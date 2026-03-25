@@ -1,0 +1,8 @@
+This text
+<<<<<<< HEAD
+Why is this a thing
+This is something
+=======
+Text from me
+Text from master
+>>>>>>> master
